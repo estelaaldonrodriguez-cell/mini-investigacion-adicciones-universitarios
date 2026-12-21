@@ -22,7 +22,6 @@ Esta investigación tiene como objetivo conocer la percepción del alumnado univ
 
 ### Percepción del efecto en el rendimiento académico
 ![Percepción del efecto en el rendimiento académico](Percepción%20del%20efecto%20en%20el%20rendimiento%20académico.png)
-
 ## Archivos de la investigación
 
 - Informe final en PDF.
