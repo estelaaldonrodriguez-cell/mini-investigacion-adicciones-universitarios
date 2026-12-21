@@ -18,11 +18,11 @@ Esta investigación tiene como objetivo conocer la percepción del alumnado univ
 
 ### Nivel de conocimiento sobre las adicciones
 
-![Nivel de conocimiento sobre las adicciones](Gráfica1.png)
+![Nivel de conocimiento sobre las adicciones](Nivel de conocimiento sobre las adicciones.png)
 
 ### Percepción del efecto en el rendimiento académico
 
-![Percepción del efecto en el rendimiento académico](Gráfico2.png)
+![Percepción del efecto en el rendimiento académico](Percepción del efecto en el rendimiento académico.png)
 
 ## Archivos de la investigación
 
